@@ -7,6 +7,7 @@ public class Person {
     // Declare a private variable to store the age of the person
     private int age;
 
+ 
     // Constructor for the Person class that initializes the name and age variables
     public Person(String name, int age) {
         // Set the name variable to the provided name parameter
